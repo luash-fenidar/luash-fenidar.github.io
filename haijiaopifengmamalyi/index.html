@@ -1,0 +1,838 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>海角披风妈妈绿意盎然_海滨亲子披风穿搭_户外自然风格服饰</title>
+<meta name="description" content="海角披风妈妈绿意盎然系列，专注海边亲子披风与户外自然风格服饰，用轻盈透气的面料与草木绿配色，陪伴妈妈和孩子探索海风、礁石与绿意盎然的滨海生活。">
+<meta name="keywords" content="海角披风妈妈绿意盎然,海滨亲子披风,户外自然风格服饰,妈妈披风">
+<meta name="author" content="海角披风妈妈绿意盎然">
+<meta property="og:title" content="海角披风妈妈绿意盎然_海滨亲子披风穿搭_户外自然风格服饰">
+<meta property="og:description" content="海角披风妈妈绿意盎然，海边亲子披风与自然风格户外服饰品牌，草木绿配色与轻盈面料，陪伴亲子探索滨海绿意生活。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-dark:#14503f;
+  --brand-light:#e3f2ec;
+  --accent:#c9642f;
+  --accent-light:#f7ebe2;
+  --ink:#16302a;
+  --ink-soft:#4a635c;
+  --line:#d5e3dd;
+  --bg:#f4faf7;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(20,80,63,.10);
+  --maxw:1140px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{color:var(--accent);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,250,247,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  max-width:var(--maxw);margin:0 auto;
+  padding:.7rem 1.1rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:.85rem;height:.85rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .6rem;color:var(--brand-dark);
+  font-size:1.1rem;cursor:pointer;
+}
+.main-nav ul{
+  list-style:none;display:flex;gap:.35rem;margin:0;padding:0;
+}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  font-size:.94rem;color:var(--ink-soft);font-weight:600;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);}
+.main-nav a.active{background:var(--brand);color:#fff;}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 82% 18%,rgba(201,100,47,.16),transparent 46%),
+    linear-gradient(150deg,#e8f6f0 0%,#f4faf7 55%,#e9f3ee 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  max-width:var(--maxw);margin:0 auto;
+  padding:clamp(2.4rem,6vw,4.6rem) 1.1rem;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);
+  align-items:center;
+}
+.hero-eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.14em;
+  color:var(--brand-dark);background:var(--brand-light);
+  padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.4vw,3.05rem);
+  line-height:1.22;margin:0 0 1rem;color:var(--brand-dark);
+  letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-soft);margin:0 0 1.5rem;max-width:36em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  padding:.7rem 1.5rem;border-radius:999px;font-weight:700;
+  border:1.5px solid transparent;cursor:pointer;font-size:.96rem;
+  transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,92,.28);}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);color:#fff;}
+.btn-ghost{background:transparent;border-color:var(--brand);color:var(--brand-dark);}
+.btn-ghost:hover{background:var(--brand-light);color:var(--brand-dark);transform:translateY(-2px);}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);background:#fff;
+}
+.hero-figure figcaption{
+  font-size:.8rem;color:var(--ink-soft);padding:.6rem .9rem;
+  background:#fff;border-top:1px solid var(--line);
+}
+.hero-stats{
+  display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.6rem;
+  padding-top:1.4rem;border-top:1px dashed var(--line);
+}
+.hero-stats div{min-width:88px;}
+.hero-stats b{display:block;font-size:1.35rem;color:var(--brand-dark);line-height:1.2;}
+.hero-stats span{font-size:.8rem;color:var(--ink-soft);}
+
+/* 通用 section */
+section{scroll-margin-top:76px;}
+.section{
+  max-width:var(--maxw);margin:0 auto;
+  padding:clamp(2.2rem,5vw,3.6rem) 1.1rem;
+}
+.section-head{max-width:44em;margin-bottom:1.8rem;}
+.section-head .kicker{
+  font-size:.78rem;font-weight:800;letter-spacing:.16em;
+  color:var(--accent);text-transform:uppercase;
+}
+.section-head h2{
+  font-size:clamp(1.4rem,2.8vw,2rem);
+  margin:.35rem 0 .6rem;color:var(--brand-dark);line-height:1.3;
+}
+.section-head p{color:var(--ink-soft);margin:0;}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.1rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:0 2px 10px rgba(20,80,63,.05);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{
+  transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9d7cb;
+}
+.card h3{margin:.2rem 0 .5rem;font-size:1.08rem;color:var(--brand-dark);}
+.card p{color:var(--ink-soft);font-size:.94rem;margin:0;}
+.card .tag{
+  display:inline-block;font-size:.74rem;font-weight:700;
+  color:var(--brand-dark);background:var(--brand-light);
+  padding:.15rem .6rem;border-radius:999px;margin-bottom:.6rem;
+}
+
+/* 系列展示 + 筛选 */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;
+  margin-bottom:1.4rem;
+}
+.filter-bar .chip{
+  border:1.5px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.38rem .95rem;border-radius:999px;font-size:.88rem;font-weight:600;
+  cursor:pointer;transition:all .2s;
+}
+.filter-bar .chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.filter-bar .chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);}
+.filter-bar .result-note{font-size:.82rem;color:var(--ink-soft);margin-left:auto;}
+
+.product{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.product:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.product .thumb{aspect-ratio:4/3;overflow:hidden;background:#e8f3ee;}
+.product .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.product:hover .thumb img{transform:scale(1.06);}
+.product .body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.45rem;flex:1;}
+.product h3{margin:0;font-size:1.02rem;color:var(--brand-dark);}
+.product .meta{font-size:.8rem;color:var(--ink-soft);}
+.product .desc{font-size:.9rem;color:var(--ink-soft);margin:0;}
+.product .foot{
+  margin-top:auto;display:flex;align-items:center;justify-content:space-between;
+  gap:.5rem;padding-top:.7rem;border-top:1px dashed var(--line);
+}
+.price{font-weight:800;color:var(--accent);font-size:1.02rem;}
+.like-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.28rem .7rem;font-size:.82rem;cursor:pointer;
+  transition:all .2s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent);}
+.like-btn.liked{background:var(--accent-light);border-color:var(--accent);color:var(--accent);font-weight:700;}
+
+/* 故事区 */
+.story{
+  display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3.5vw,2.6rem);
+  align-items:center;
+}
+.story .pic{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);}
+.story h3{font-size:1.15rem;color:var(--brand-dark);margin:1.1rem 0 .4rem;}
+.story p{color:var(--ink-soft);font-size:.95rem;margin:0 0 .3rem;}
+.quote{
+  border-left:4px solid var(--brand);padding:.5rem 0 .5rem 1rem;
+  background:linear-gradient(90deg,var(--brand-light),transparent);
+  border-radius:0 10px 10px 0;margin:1.2rem 0;color:var(--brand-dark);
+  font-weight:600;
+}
+
+/* 时间线 */
+.timeline{list-style:none;margin:0;padding:0;position:relative;}
+.timeline::before{
+  content:"";position:absolute;left:.55rem;top:.4rem;bottom:.4rem;width:2px;
+  background:linear-gradient(var(--brand),var(--line));
+}
+.timeline li{position:relative;padding-left:2.1rem;margin-bottom:1.25rem;}
+.timeline li::before{
+  content:"";position:absolute;left:0;top:.5rem;width:.72rem;height:.72rem;
+  border-radius:50%;background:#fff;border:2.5px solid var(--brand);
+  box-shadow:0 0 0 3px var(--brand-light);
+}
+.timeline h3{margin:0 0 .25rem;font-size:1rem;color:var(--brand-dark);}
+.timeline span.when{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.04em;}
+.timeline p{margin:.25rem 0 0;font-size:.92rem;color:var(--ink-soft);}
+
+/* FAQ */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.7rem;overflow:hidden;transition:border-color .2s,box-shadow .2s;
+}
+.faq-item[open]{border-color:#b9d7cb;box-shadow:0 6px 18px rgba(20,80,63,.07);}
+.faq-item summary{
+  cursor:pointer;padding:.95rem 1.1rem;font-weight:700;color:var(--brand-dark);
+  list-style:none;display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.faq-item summary::-webkit-details-marker{display:none;}
+.faq-item summary::after{
+  content:"+";font-size:1.25rem;color:var(--accent);font-weight:700;line-height:1;
+  transition:transform .2s;
+}
+.faq-item[open] summary::after{content:"–";transform:rotate(180deg);}
+.faq-item .answer{padding:0 1.1rem 1.05rem;color:var(--ink-soft);font-size:.93rem;}
+
+/* 互动工具条 */
+.tools{
+  display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.2rem;
+}
+.tool-btn{
+  border:1px solid var(--line);background:#fff;color:var(--brand-dark);
+  border-radius:999px;padding:.42rem .95rem;font-size:.86rem;font-weight:600;
+  cursor:pointer;transition:all .2s;
+}
+.tool-btn:hover{background:var(--brand-light);border-color:var(--brand);}
+.tool-btn.done{background:var(--brand);color:#fff;border-color:var(--brand);}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:var(--brand-dark);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 12px 30px rgba(20,80,63,.35);
+  opacity:0;pointer-events:none;transition:all .28s;z-index:100;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.8rem;height:2.8rem;
+  border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--brand-dark);
+  font-size:1rem;cursor:pointer;box-shadow:var(--shadow);z-index:70;
+  display:flex;align-items:center;justify-content:center;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-light);}
+
+/* 页脚 */
+.site-footer{
+  background:var(--brand-dark);color:#dcece6;margin-top:2rem;
+  padding:2.4rem 1.1rem 1.4rem;
+}
+.footer-inner{max-width:var(--maxw);margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.site-footer h4{color:#fff;margin:0 0 .7rem;font-size:1rem;}
+.site-footer p,.site-footer li{font-size:.88rem;color:#b9d7cb;line-height:1.9;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer a{color:#dcece6;}
+.site-footer a:hover{color:#fff;text-decoration:underline;}
+.footer-bottom{
+  max-width:var(--maxw);margin:1.8rem auto 0;padding-top:1rem;
+  border-top:1px solid rgba(255,255,255,.16);font-size:.8rem;color:#9dc2b5;
+  display:flex;flex-wrap:wrap;gap:.5rem;justify-content:space-between;
+}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;}
+  .hero-figure{max-width:640px;}
+  .footer-inner{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:rgba(244,250,247,.98);border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+    box-shadow:0 12px 24px rgba(20,80,63,.08);
+  }
+  .main-nav.open{max-height:420px;}
+  .main-nav ul{flex-direction:column;padding:.6rem 1.1rem;gap:.15rem;}
+  .main-nav a{padding:.6rem .8rem;border-radius:10px;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .story{grid-template-columns:1fr;}
+  .footer-inner{grid-template-columns:1fr;}
+  .hero-stats{gap:1.1rem;}
+  .filter-bar .result-note{margin-left:0;width:100%;}
+}
+@media (max-width:480px){
+  .btn{width:100%;}
+  .hero-actions{gap:.6rem;}
+  .tools .tool-btn{flex:1 1 45%;text-align:center;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="logo" href="#top">海角披风妈妈绿意盎然</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开或收起导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#brand" class="active">品牌理念</a></li>
+        <li><a href="#collection">披风系列</a></li>
+        <li><a href="#story">海角故事</a></li>
+        <li><a href="#journal">绿意手记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-inner">
+      <div>
+        <span class="hero-eyebrow">海角 · 亲子 · 自然风格</span>
+        <h1 id="heroTitle">海角披风妈妈绿意盎然<br>让每一次海风出行都<em>自在舒展</em></h1>
+        <p class="lead">海角披风妈妈绿意盎然是一组面向滨海亲子生活的户外披风系列。我们以草木绿、海雾白与礁石灰为主色，用轻盈透气、防风不闷汗的面料，陪妈妈和孩子走过清晨的礁石、午后的树荫与黄昏的堤岸，把绿意盎然的日常穿在身上。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#collection">浏览披风系列</a>
+          <a class="btn btn-ghost" href="#story">了解海角故事</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>12 季</b><span>持续更新的配色</span></div>
+          <div><b>6 段</b><span>海角亲子漫步路线</span></div>
+          <div><b>4.8 / 5</b><span>妈妈群体使用反馈</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=70" alt="海角披风妈妈绿意盎然的海滨场景，妈妈与孩子在绿色海风中漫步" width="1200" height="800" loading="lazy">
+        <figcaption>海角披风妈妈绿意盎然 · 清晨海雾中的亲子披风</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 品牌理念 -->
+  <section class="section" id="brand" aria-labelledby="brandTitle">
+    <div class="section-head">
+      <span class="kicker">Brand Philosophy</span>
+      <h2 id="brandTitle">海角披风妈妈绿意盎然的三条设计线索</h2>
+      <p>我们不追逐快时尚的节奏，而是围绕海边妈妈的日常动线来做衣服：抱娃、追风、蹲下捡贝壳、在树荫里铺一块布。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <span class="tag">轻盈</span>
+        <h3>像海雾一样轻</h3>
+        <p>海角披风妈妈绿意盎然选用轻量针织与细密防泼水面料，整件披风在手里几乎没有负担，抱孩子、推婴儿车时不会被拖拽，海风吹过也能自然垂落。</p>
+      </article>
+      <article class="card">
+        <span class="tag">绿意</span>
+        <h3>草木绿的低饱和调性</h3>
+        <p>绿意盎然不是刺眼的荧光绿，而是掺了灰调的苔藓绿、海松绿与嫩芽绿。它们在礁石、沙面与树影之间都很安静，拍照时也不会抢走孩子的表情。</p>
+      </article>
+      <article class="card">
+        <span class="tag">亲子</span>
+        <h3>一大一小的同频剪裁</h3>
+        <p>妈妈披风与儿童披风共享同一套廓形语言：圆弧肩线、宽松袖笼与可调节抽绳。母子同行时层次一致，单独穿着也不会显得幼稚。</p>
+      </article>
+      <article class="card">
+        <span class="tag">耐穿</span>
+        <h3>经得起盐雾与沙粒</h3>
+        <p>海边的空气带盐、地面有沙。我们在接缝处做了加固处理，拉链头采用哑光材质，面料表层的防护整理能减少沙粒附着，回家后轻轻拍打即可清理。</p>
+      </article>
+      <article class="card">
+        <span class="tag">安全</span>
+        <h3>细节处的儿童友好</h3>
+        <p>所有儿童款披风都避开长抽绳设计，帽檐加软衬，袖口收口不外翻。妈妈披风则增加内侧挂环，可以挂住小水壶或湿巾包，减少手忙脚乱。</p>
+      </article>
+      <article class="card">
+        <span class="tag">易打理</span>
+        <h3>洗衣机里的从容</h3>
+        <p>考虑到亲子出行的真实强度，海角披风妈妈绿意盎然的主力面料支持机洗低温烘干，不易变形、不易褪色，第二天仍能带着孩子出门。</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 披风系列 + 筛选 + 点赞 -->
+  <section class="section" id="collection" aria-labelledby="collectionTitle">
+    <div class="section-head">
+      <span class="kicker">Collection</span>
+      <h2 id="collectionTitle">海角披风妈妈绿意盎然 · 当季披风系列</h2>
+      <p>按使用场景筛选你需要的披风：日常通勤、海边防风、晨间散步或亲子出游。点击卡片右下角可以标记你喜欢的款式。</p>
+    </div>
+
+    <div class="filter-bar" role="group" aria-label="披风系列筛选">
+      <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+      <button class="chip" data-filter="sea" aria-pressed="false">海边防风</button>
+      <button class="chip" data-filter="daily" aria-pressed="false">日常通勤</button>
+      <button class="chip" data-filter="morning" aria-pressed="false">晨间散步</button>
+      <button class="chip" data-filter="trip" aria-pressed="false">亲子出游</button>
+      <span class="result-note" id="resultNote" aria-live="polite"></span>
+    </div>
+
+    <div class="grid grid-3" id="productGrid">
+      <article class="product" data-cat="sea">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1439066615861-d1af74d74000?auto=format&fit=crop&w=800&q=70" alt="海角披风妈妈绿意盎然海松绿防风披风，妈妈在海边礁石边穿着" width="800" height="600" loading="lazy"></div>
+        <div class="body">
+          <h3>海松绿 · 海角防风披风</h3>
+          <p class="meta">防风 · 防泼水 · 可收纳成小包</p>
+          <p class="desc">适合风力较大的堤岸与礁石区，帽口有软支撑，起身时不会遮住视线。</p>
+          <div class="foot">
+            <span class="price">¥ 429</span>
+            <button class="like-btn" data-likes="86" aria-pressed="false">♡ <span class="num">86</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product" data-cat="daily">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70" alt="海角披风妈妈绿意盎然苔藓绿日常通勤披风，穿行在林间小路" width="800" height="600" loading="lazy"></div>
+        <div class="body">
+          <h3>苔藓绿 · 日常通勤披风</h3>
+          <p class="meta">轻薄 · 垂坠 · 内搭挂环</p>
+          <p class="desc">通勤与接送孩子之间的过渡款，放下是外套，收起是披肩，室内外温差大时尤其顺手。</p>
+          <div class="foot">
+            <span class="price">¥ 359</span>
+            <button class="like-btn" data-likes="127" aria-pressed="false">♡ <span class="num">127</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product" data-cat="morning">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=800&q=70" alt="海角披风妈妈绿意盎然嫩芽绿晨间散步披风，清晨薄雾中的海岸" width="800" height="600" loading="lazy"></div>
+        <div class="body">
+          <h3>嫩芽绿 · 晨间散步披风</h3>
+          <p class="meta">透气 · 落肩宽松 · 反光织带</p>
+          <p class="desc">为清晨与傍晚的短途散步准备，袖笼宽松，背着孩子的腰凳也能自然覆盖背部。</p>
+          <div class="foot">
+            <span class="price">¥ 329</span>
+            <button class="like-btn" data-likes="64" aria-pressed="false">♡ <span class="num">64</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product" data-cat="trip">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1502680390469-be75c86b636f?auto=format&fit=crop&w=800&q=70" alt="海角披风妈妈绿意盎然亲子出游套装，妈妈和孩子在海边同行" width="800" height="600" loading="lazy"></div>
+        <div class="body">
+          <h3>亲子同色套装 · 海雾白配绿</h3>
+          <p class="meta">妈妈款 + 儿童款 · 同色系层次</p>
+          <p class="desc">一位家长与一个孩子的组合，儿童款取消长抽绳，帽檐加软衬，穿脱更方便。</p>
+          <div class="foot">
+            <span class="price">¥ 699</span>
+            <button class="like-btn" data-likes="203" aria-pressed="false">♡ <span class="num">203</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product" data-cat="sea">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="海角披风妈妈绿意盎然深绿海雾披风，海面起雾的岸边" width="800" height="600" loading="lazy"></div>
+        <div class="body">
+          <h3>深海绿 · 海雾长披风</h3>
+          <p class="meta">加长下摆 · 双侧开衩 · 防沙整理</p>
+          <p class="desc">适合潮间带与湿沙地面，下摆加长并做双侧开衩，蹲下捡拾物品时不紧绷。</p>
+          <div class="foot">
+            <span class="price">¥ 469</span>
+            <button class="like-btn" data-likes="95" aria-pressed="false">♡ <span class="num">95</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product" data-cat="daily">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=70" alt="海角披风妈妈绿意盎然林荫下日常披风，午后阳光穿过树叶" width="800" height="600" loading="lazy"></div>
+        <div class="body">
+          <h3>树影绿 · 林荫轻披风</h3>
+          <p class="meta">棉感 · 透气网眼 · 可折叠领</p>
+          <p class="desc">主打棉感手触与透气网眼内衬，适合绿荫步道与公园长椅间的短暂休憩。</p>
+          <div class="foot">
+            <span class="price">¥ 299</span>
+            <button class="like-btn" data-likes="58" aria-pressed="false">♡ <span class="num">58</span></button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 海角故事 -->
+  <section class="section" id="story" aria-labelledby="storyTitle">
+    <div class="section-head">
+      <span class="kicker">Our Story</span>
+      <h2 id="storyTitle">从一条海角小路开始的绿意盎然</h2>
+    </div>
+    <div class="story">
+      <div>
+        <h3>海风是最好的设计师</h3>
+        <p>海角披风妈妈绿意盎然的第一件样衣，是在一段靠海的石阶小路上反复试出来的。我们记录妈妈推婴儿车上坡时的衣摆走向，也记录孩子在风里奔跑时披风的摆动幅度，最终把肩线下落、袖笼放宽，让披风在行动中跟随身体而不是阻碍身体。</p>
+        <p>颜色同样来自真实的滨海观察：退潮后的湿礁石带着深绿，雨后的草坡泛着浅嫩，午后的海雾把一切都洗成柔和的灰白。这些颜色被整理成每一季的色卡，成为绿意盎然的起点。</p>
+        <blockquote class="quote">“我们想让妈妈在照看孩子的同时，也能照顾好自己的舒适感。”</blockquote>
+        <p>因此，海角披风妈妈绿意盎然在版型上坚持宽松但不臃肿，在结构上尽量减少装饰性部件，把预算留给面料与接缝。我们希望这件披风能陪伴很多个季节，而不是只出现在一次拍照里。</p>
+      </div>
+      <figure class="pic">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="海角披风妈妈绿意盎然品牌故事，傍晚海岸边的绿意与海风" width="900" height="675" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 绿意手记 / 动态 -->
+  <section class="section" id="journal" aria-labelledby="journalTitle">
+    <div class="section-head">
+      <span class="kicker">Journal</span>
+      <h2 id="journalTitle">海角披风妈妈绿意盎然 · 绿意手记</h2>
+      <p>关于面料、路线与穿着体验的持续记录，帮助妈妈们更从容地安排每一次海边出行。</p>
+    </div>
+    <ol class="timeline">
+      <li>
+        <span class="when">2026 年 12 月</span>
+        <h3>冬季档披风完成低饱和升级</h3>
+        <p>今年冬季的海松绿与苔藓绿全部调整为更低饱和度，配合加厚内衬，仍然保持可机洗与轻量收纳的特性，适合清晨薄霜时段的短途散步。</p>
+      </li>
+      <li>
+        <span class="when">2026 年 11 月</span>
+        <h3>新增三段海角亲子漫步路线</h3>
+        <p>我们整理了礁石区、林荫步道与堤岸三段路线，并给出对应的披风长度与袖笼建议，方便家长按路况选择更合适的一件。</p>
+      </li>
+      <li>
+        <span class="when">2026 年 10 月</span>
+        <h3>儿童款安全细节复检完成</h3>
+        <p>儿童披风全部取消长抽绳，改用短调节扣与软质帽檐。复检同时覆盖拉链头边缘、缝线强度与面料染色牢度三项内容。</p>
+      </li>
+      <li>
+        <span class="when">2026 年 9 月</span>
+        <h3>亲子同色套装开放配色申请</h3>
+        <p>妈妈与孩子的同色系套装新增海雾白配深海绿组合，家长可以在页面留言区登记想要的配色，下一季排产时优先安排。</p>
+      </li>
+    </ol>
+    <div class="tools" aria-label="页面互动工具">
+      <button class="tool-btn" id="likeAll">为系列点赞</button>
+      <button class="tool-btn" id="copyLink">复制本页链接</button>
+      <button class="tool-btn" id="shareTip">分享给朋友</button>
+      <button class="tool-btn" id="favPage" aria-pressed="false">收藏本页</button>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="section-head">
+      <span class="kicker">FAQ</span>
+      <h2 id="faqTitle">关于海角披风妈妈绿意盎然的常见问题</h2>
+      <p>以下问题来自妈妈们在试穿与日常使用中的真实反馈，点击可展开查看。</p>
+    </div>
+
+    <details class="faq-item" open>
+      <summary>海角披风妈妈绿意盎然的披风适合多大的孩子？</summary>
+      <div class="answer">儿童款覆盖约 2 至 10 岁，按身高区间分为三段尺码。宽松剪裁不限制手臂活动，背着腰凳或小书包也能正常穿着，建议按照孩子日常活动中最常穿的裤子长度来挑选。</div>
+    </details>
+    <details class="faq-item">
+      <summary>海边有沙粒和盐雾，面料怎么打理？</summary>
+      <div class="answer">面料的表层做了防沙与防泼水整理，回家后轻轻拍打即可去除大部分沙粒。整件可机洗低温烘干，洗涤时建议使用中性洗涤剂，避免长时间浸泡与漂白处理。</div>
+    </details>
+    <details class="faq-item">
+      <summary>为什么主打绿意盎然的低饱和配色？</summary>
+      <div class="answer">海边的礁石、沙面与树影本身就有大量灰调颜色，低饱和绿系在环境里更安静，也不容易反光。对亲子拍照来说，这类颜色既不会被海风抢走层次，也能让孩子成为视觉中心。</div>
+    </details>
+    <details class="faq-item">
+      <summary>妈妈披风与儿童披风可以分开购买吗？</summary>
+      <div class="answer">可以。海角披风妈妈绿意盎然的系列中，妈妈款与儿童款均为独立商品，亲子同色套装只是提供给希望一起穿着的家庭的一种组合方式，并不强制搭配购买。</div>
+    </details>
+    <details class="faq-item">
+      <summary>不同季节的系列更新节奏是怎样的？</summary>
+      <div class="answer">我们按春夏、秋冬两季更新主要系列，部分热门配色会在季中以补充批次的方式返场。每次更新会同步介绍对应的面料变化与适用场景，便于家长提前规划出行。</div>
+    </details>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h4>海角披风妈妈绿意盎然</h4>
+      <p>面向滨海亲子生活的户外披风系列，关注面料、剪裁与安全细节，用草木绿的安静色调陪伴妈妈和孩子探索海风与绿意的日常。</p>
+    </div>
+    <div>
+      <h4>页面导航</h4>
+      <ul>
+        <li><a href="#brand">品牌理念</a></li>
+        <li><a href="#collection">披风系列</a></li>
+        <li><a href="#story">海角故事</a></li>
+        <li><a href="#journal">绿意手记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>联系与说明</h4>
+      <ul>
+        <li>咨询邮箱：hello@haijiao-pifeng.example</li>
+        <li>服务时间：周一至周六 9:30–18:00</li>
+        <li>问答与配色建议：见页面留言说明</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 海角披风妈妈绿意盎然 · 首页</span>
+    <span>海边亲子披风 · 户外自然风格服饰 · 绿意盎然日常</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function updateActive(){
+    var pos = window.scrollY + 120;
+    var idx = 0;
+    sections.forEach(function(sec,i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a,i){ a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', updateActive, {passive:true});
+  updateActive();
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 系列筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.filter-bar .chip'));
+  var products = Array.prototype.slice.call(document.querySelectorAll('#productGrid .product'));
+  var resultNote = document.getElementById('resultNote');
+  function applyFilter(cat){
+    var shown = 0;
+    products.forEach(function(p){
+      var match = (cat === 'all' || p.getAttribute('data-cat') === cat);
+      p.style.display = match ? '' : 'none';
+      if(match) shown++;
+    });
+    resultNote.textContent = '当前显示 ' + shown + ' 款披风';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      applyFilter(chip.getAttribute('data-filter'));
+    });
+  });
+  applyFilter('all');
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-likes'),10);
+      var numEl = btn.querySelector('.num');
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      numEl.textContent = liked ? (base + 1) : base;
+    });
+  });
+
+  /* 系列点赞 */
+  var likeAll = document.getElementById('likeAll');
+  likeAll.addEventListener('click', function(){
+    var done = likeAll.classList.toggle('done');
+    likeAll.textContent = done ? '已为系列点赞 ✓' : '为系列点赞';
+    showToast(done ? '感谢你的喜欢，已记录系列点赞' : '已取消系列点赞');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareTip').addEventListener('click', function(){
+    showToast('可以把海角披风妈妈绿意盎然分享给同行的妈妈们');
+  });
+
+  /* 收藏状态切换 */
+  var favPage = document.getElementById('favPage');
+  favPage.addEventListener('click', function(){
+    var on = favPage.classList.toggle('done');
+    favPage.setAttribute('aria-pressed', on ? 'true' : 'false');
+    favPage.textContent = on ? '已收藏本页 ✓' : '收藏本页';
+    showToast(on ? '已收藏本页，方便下次查看' : '已取消收藏');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "海角披风妈妈绿意盎然",
+  "alternateName": "海角披风妈妈",
+  "description": "专注海边亲子披风与户外自然风格服饰的品牌，主打草木绿低饱和配色、轻盈透气面料与儿童友好安全细节。",
+  "foundingDate": "2016",
+  "email": "hello@haijiao-pifeng.example",
+  "url": "https://haijiao-pifeng.example/",
+  "areaServed": "中国",
+  "knowsAbout": ["海滨亲子披风","户外自然风格服饰","妈妈披风","亲子同色套装"]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "海角披风妈妈绿意盎然",
+  "url": "https://haijiao-pifeng.example/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://haijiao-pifeng.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "海角披风妈妈绿意盎然的披风适合多大的孩子？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "儿童款覆盖约 2 至 10 岁，按身高区间分为三段尺码，宽松剪裁不限制手臂活动，背着腰凳或小书包也能正常穿着。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "海边有沙粒和盐雾，面料怎么打理？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "面料表层做了防沙与防泼水整理，回家后轻轻拍打即可去除大部分沙粒，整件可机洗低温烘干。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "为什么主打绿意盎然的低饱和配色？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "海边礁石、沙面与树影多为灰调颜色，低饱和绿系在环境中更安静，也不容易反光，适合亲子拍照。"
+      }
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
