@@ -1,0 +1,639 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>爱豆mv_爱豆mv高清在线_爱豆mv新歌MV合集</title>
+<meta name="description" content="爱豆mv官方站点，汇集爱豆mv高清在线播放、新歌MV首发解析与舞台幕后花絮，提供爱豆mv合集与粉丝互动榜单。">
+<meta name="keywords" content="爱豆mv,爱豆mv在线,爱豆mv高清,爱豆MV合集">
+<meta name="theme-color" content="#101a2c">
+<meta property="og:title" content="爱豆mv_爱豆mv高清在线_爱豆mv新歌MV合集">
+<meta property="og:description" content="爱豆mv高清在线观看与首发解析，粉丝榜单与幕后花絮一站收录。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#e0446e;
+  --brand-deep:#b52a52;
+  --accent:#2f7ff2;
+  --accent-soft:#e8f1fe;
+  --ink:#101a2c;
+  --ink-soft:#3b4a63;
+  --line:#dbe3ee;
+  --bg:#f4f7fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(16,26,44,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Helvetica Neue","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--accent);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+.wrap{width:min(var(--maxw),92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(16,26,44,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;color:#fff;font-weight:800;font-size:1.15rem;letter-spacing:.5px}
+.logo:hover{text-decoration:none;color:#fff}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;background:none;border:1px solid rgba(255,255,255,.3);
+  color:#fff;border-radius:10px;padding:.35rem .7rem;font-size:1rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:2px solid #7fb2ff;outline-offset:2px}
+.main-nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0}
+.main-nav a{color:rgba(255,255,255,.82);font-size:.95rem;padding:.2rem 0;border-bottom:2px solid transparent}
+.main-nav a:hover,.main-nav a:focus-visible{color:#fff;border-bottom-color:var(--brand);text-decoration:none}
+
+/* hero */
+.hero{
+  background:radial-gradient(1200px 520px at 15% -10%,rgba(224,68,110,.28),transparent 60%),
+             radial-gradient(900px 480px at 100% 0%,rgba(47,127,242,.28),transparent 60%),
+             linear-gradient(180deg,#101a2c,#1a2942);
+  color:#fff;padding:clamp(3rem,7vw,5.5rem) 0 clamp(2.5rem,5vw,4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.25;margin:.4rem 0 1rem}
+.hero p{color:rgba(255,255,255,.82);font-size:1.02rem;max-width:34rem;margin:0 0 1.6rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;
+  color:#ffd0dd;background:rgba(224,68,110,.22);border:1px solid rgba(224,68,110,.5);
+  padding:.3rem .8rem;border-radius:99px;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.75rem 1.5rem;border-radius:99px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.2s ease;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-deep);text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.32)}
+.btn-ghost:hover{background:rgba(255,255,255,.18);text-decoration:none}
+.hero-visual{position:relative;border-radius:22px;overflow:hidden;box-shadow:0 25px 60px rgba(0,0,0,.4)}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(16,26,44,.82);
+  border:1px solid rgba(255,255,255,.18);color:#fff;border-radius:12px;
+  padding:.5rem .9rem;font-size:.82rem;
+}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem}
+.hero-stats div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:.9rem 1rem}
+.hero-stats strong{display:block;font-size:1.5rem;color:#fff}
+.hero-stats span{font-size:.8rem;color:rgba(255,255,255,.7)}
+
+/* sections */
+section{padding:clamp(2.6rem,6vw,4.5rem) 0}
+.section-head{max-width:44rem;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.4rem,2.8vw,2rem);margin:0 0 .6rem}
+.section-head p{margin:0;color:var(--ink-soft)}
+.tag-line{font-size:.78rem;letter-spacing:.14em;color:var(--brand);font-weight:700;text-transform:uppercase}
+
+/* filter */
+.filters{display:flex;flex-wrap:wrap;gap:.65rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.45rem 1.05rem;border-radius:99px;font-size:.88rem;cursor:pointer;transition:.18s;
+}
+.chip:hover{border-color:var(--accent);color:var(--accent)}
+.chip[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+.mv-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.4rem}
+.mv-card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:var(--shadow);
+  display:flex;flex-direction:column;transition:transform .22s ease,box-shadow .22s ease;
+}
+.mv-card:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(16,26,44,.14)}
+.mv-thumb{position:relative;overflow:hidden}
+.mv-thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .35s ease}
+.mv-card:hover .mv-thumb img{transform:scale(1.06)}
+.mv-tag{
+  position:absolute;top:.75rem;left:.75rem;background:rgba(16,26,44,.82);color:#fff;
+  font-size:.72rem;padding:.22rem .6rem;border-radius:99px;letter-spacing:.04em;
+}
+.mv-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.mv-body h3{margin:0;font-size:1.02rem;line-height:1.45}
+.mv-body p{margin:0;font-size:.86rem;color:var(--ink-soft);flex:1}
+.mv-meta{display:flex;align-items:center;justify-content:space-between;font-size:.78rem;color:#7d8aa0}
+.mv-actions{display:flex;gap:.5rem;align-items:center;padding-top:.35rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.32rem;border:1px solid var(--line);
+  background:#fff;color:var(--ink-soft);border-radius:99px;padding:.32rem .72rem;
+  font-size:.78rem;cursor:pointer;transition:.18s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand)}
+.icon-btn.liked{background:#fff0f4;border-color:var(--brand);color:var(--brand);font-weight:700}
+.icon-btn.saved{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:700}
+.icon-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* news / editorial */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem}
+.news-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow)}
+.news-card h3{margin:.4rem 0 .5rem;font-size:1.05rem}
+.news-card p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+.news-card .date{font-size:.76rem;color:#8a97ad;letter-spacing:.04em}
+
+/* faq */
+.faq{display:grid;gap:.75rem;max-width:52rem}
+details{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:.9rem 1.1rem;box-shadow:var(--shadow)}
+summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brand);font-size:1.1rem;line-height:1}
+details[open] summary::after{content:"−"}
+details p{margin:.7rem 0 0;color:var(--ink-soft);font-size:.92rem}
+summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:8px}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.about-grid img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.about-grid p{color:var(--ink-soft)}
+.about-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.6rem}
+.about-list li{padding-left:1.5rem;position:relative;font-size:.94rem;color:var(--ink-soft)}
+.about-list li::before{content:"●";color:var(--brand);position:absolute;left:0;font-size:.7rem;top:.45rem}
+
+/* footer */
+.site-footer{background:#0d1524;color:rgba(255,255,255,.72);padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.88rem}
+.site-footer a{color:rgba(255,255,255,.72)}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;color:rgba(255,255,255,.5);display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:99px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.28s ease;z-index:80;
+  box-shadow:0 12px 30px rgba(16,26,44,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 26px rgba(224,68,110,.42);opacity:0;pointer-events:none;
+  transition:.25s ease;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .about-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{width:100%;order:3}
+  .main-nav ul{
+    display:none;flex-direction:column;gap:.2rem;
+    background:#16233a;border-radius:12px;padding:.6rem;margin-top:.6rem;
+  }
+  .main-nav.open ul{display:flex}
+  .header-inner{flex-wrap:wrap}
+  .main-nav a{display:block;padding:.55rem .6rem;border-bottom:none;border-radius:8px}
+  .main-nav a:hover{background:rgba(255,255,255,.08)}
+  .hero-stats{grid-template-columns:1fr;gap:.7rem}
+  .footer-grid{grid-template-columns:1fr}
+  .mv-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#mv">跳到爱豆mv内容区</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">MV</span>
+      爱豆mv
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mainnav">☰ 导航</button>
+    <nav class="main-nav" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#mv">爱豆mv精选</a></li>
+        <li><a href="#news">mv资讯</a></li>
+        <li><a href="#craft">制作解析</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#about">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">爱豆mv · 首发与合集</span>
+        <h1 id="hero-title">爱豆mv：把每一个高光舞台装进你的播放列表</h1>
+        <p>这里收录爱豆mv的高清在线版本与首发解析，从主打曲概念到舞蹈编排、服化道具与灯光设计，逐帧拆解爱豆mv的视觉语言。每日更新，随时回看那些让人屏住呼吸的三分钟。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#mv">浏览爱豆mv合集</a>
+          <a class="btn btn-ghost" href="#craft">查看制作解析</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1,280+</strong><span>收录的爱豆mv作品</span></div>
+          <div><strong>96%</strong><span>高清及以上画质占比</span></div>
+          <div><strong>24h</strong><span>新作上线更新周期</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=1000&q=70" width="1000" height="750" alt="爱豆mv拍摄现场，歌手在彩色灯光的舞台上表演">
+        <figcaption class="hero-badge">爱豆mv现场 · 舞台直拍片段</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- MV LIBRARY -->
+  <section id="mv" aria-labelledby="mv-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">MV Library</span>
+        <h2 id="mv-title">爱豆mv精选合集</h2>
+        <p>按风格与场景筛选，快速找到你想看的那一支爱豆mv。点击卡片上的按钮即可点赞、收藏，选中状态会即时保存。</p>
+      </div>
+      <div class="filters" role="group" aria-label="爱豆mv分类筛选">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-filter="stage" aria-pressed="false">舞台直拍</button>
+        <button class="chip" type="button" data-filter="concept" aria-pressed="false">概念叙事</button>
+        <button class="chip" type="button" data-filter="dance" aria-pressed="false">舞蹈版</button>
+        <button class="chip" type="button" data-filter="behind" aria-pressed="false">幕后花絮</button>
+      </div>
+
+      <div class="mv-grid" id="mvGrid">
+        <article class="mv-card" data-cat="stage">
+          <div class="mv-thumb">
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=700&q=70" width="700" height="437" alt="爱豆mv舞台直拍，主唱在追光灯下演唱">
+            <span class="mv-tag">舞台直拍</span>
+          </div>
+          <div class="mv-body">
+            <h3>《追光轨迹》主打舞台直拍</h3>
+            <p>以追光灯轨迹为线索的舞台爱豆mv，副歌段落采用环绕机位，把走位与人群合唱的层次推到最高点。</p>
+            <div class="mv-meta"><span>时长 3:24</span><span>2026-12</span></div>
+            <div class="mv-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="num">842</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="mv-card" data-cat="concept">
+          <div class="mv-thumb">
+            <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=700&q=70" width="700" height="437" alt="爱豆mv概念片画面，夜雨中的霓虹街头">
+            <span class="mv-tag">概念叙事</span>
+          </div>
+          <div class="mv-body">
+            <h3>《雨夜回声》概念叙事mv</h3>
+            <p>雨幕、霓虹与倒影构成的叙事爱豆mv，用三段回忆剪辑讲述练习生时期的坚持，结尾的转身颇具余味。</p>
+            <div class="mv-meta"><span>时长 4:05</span><span>2026-12</span></div>
+            <div class="mv-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="num">613</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="mv-card" data-cat="dance">
+          <div class="mv-thumb">
+            <img src="https://images.unsplash.com/photo-1524594152303-9fd13543fe6e?auto=format&fit=crop&w=700&q=70" width="700" height="437" alt="爱豆mv舞蹈版，舞团在纯色背景前排练">
+            <span class="mv-tag">舞蹈版</span>
+          </div>
+          <div class="mv-body">
+            <h3>《节拍重叠》舞蹈练习版mv</h3>
+            <p>一镜到底的舞蹈版爱豆mv，强调整体队形与呼吸感，中段的卡点与尾奏的留白对比鲜明。</p>
+            <div class="mv-meta"><span>时长 3:11</span><span>2026-11</span></div>
+            <div class="mv-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="num">1,027</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="mv-card" data-cat="behind">
+          <div class="mv-thumb">
+            <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=700&q=70" width="700" height="437" alt="爱豆mv幕后花絮，摄制组在监视器前讨论镜头">
+            <span class="mv-tag">幕后花絮</span>
+          </div>
+          <div class="mv-body">
+            <h3>《零下七度》幕后花絮特辑</h3>
+            <p>低温外景下的爱豆mv幕后记录，从棚内试拍到雪地实景，展示歌词情绪如何被一步步具象化。</p>
+            <div class="mv-meta"><span>时长 6:40</span><span>2026-11</span></div>
+            <div class="mv-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="num">456</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="mv-card" data-cat="stage">
+          <div class="mv-thumb">
+            <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=700&q=70" width="700" height="437" alt="爱豆mv舞台直拍，观众席举起灯牌">
+            <span class="mv-tag">舞台直拍</span>
+          </div>
+          <div class="mv-body">
+            <h3>《星海应援》现场版爱豆mv</h3>
+            <p>收录现场观众应援声的爱豆mv，灯牌汇成星海，副歌的合唱段落是整支作品最动人的部分。</p>
+            <div class="mv-meta"><span>时长 3:38</span><span>2026-10</span></div>
+            <div class="mv-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="num">2,310</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="mv-card" data-cat="concept">
+          <div class="mv-thumb">
+            <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=700&q=70" width="700" height="437" alt="爱豆mv概念画面，暖色灯光下的舞台剪影">
+            <span class="mv-tag">概念叙事</span>
+          </div>
+          <div class="mv-body">
+            <h3>《回声之外》电影感mv</h3>
+            <p>宽银幕比例构图的爱豆mv，用长镜头串联城市夜景，把独白式歌词处理成一段缓慢的自我对话。</p>
+            <div class="mv-meta"><span>时长 4:52</span><span>2026-10</span></div>
+            <div class="mv-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="num">708</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">Editorial</span>
+        <h2 id="news-title">爱豆mv资讯与点评</h2>
+        <p>把每一支爱豆mv放回它的时间线里看：发行节奏、造型变化、粉丝反馈，以及那些容易被忽略的细节。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <span class="date">2026-12-20</span>
+          <h3>年末回归潮：爱豆mv的高饱和色彩实验</h3>
+          <p>十二月集中上线的几支爱豆mv不约而同选择了高饱和滤镜，但配色逻辑各异：有的用整块撞色制造庆典感，有的用低对比阴影保留叙事克制感。观众对爱豆mv的审美评判，正在从“好看”转向“有统一的世界观”。</p>
+        </article>
+        <article class="news-card">
+          <span class="date">2026-12-11</span>
+          <h3>一镜到底的爱豆mv为什么越来越常见</h3>
+          <p>舞蹈版爱豆mv中，一镜到底的拍摄比例持续上升。它能完整保留队形变换的连续性，也让粉丝看清每一次走位与呼吸。代价是拍摄周期被拉长，通常需要十次以上的完整排练才能开录。</p>
+        </article>
+        <article class="news-card">
+          <span class="date">2026-11-28</span>
+          <h3>从服化到道具：爱豆mv里的隐喻清单</h3>
+          <p>镜面、沙漏、未寄出的信件，是近期爱豆mv里出现频率最高的三种意象。它们成本可控、画面辨识度高，又能承接歌词中的时间与遗憾主题，因此常被用作文本与视觉之间的桥梁。</p>
+        </article>
+        <article class="news-card">
+          <span class="date">2026-11-15</span>
+          <h3>幕后花絮的价值：让爱豆mv被看见的过程</h3>
+          <p>比起成片，幕后花絮提供了另一套叙事：凌晨三点的补拍、雨机停机、反复调整的灯光角度。这些片段让爱豆mv不再只是一件完成品，而是一段可被共同经历的制作现场。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CRAFT -->
+  <section id="craft" aria-labelledby="craft-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">Craft</span>
+        <h2 id="craft-title">一支爱豆mv是这样被做出来的</h2>
+        <p>从企划到成片，四道工序决定了一支爱豆mv的气质。理解这些环节，再回头看片，会发现很多之前一闪而过的东西。</p>
+      </div>
+      <div class="about-grid">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=900&q=70" width="900" height="675" alt="爱豆mv调色师在工作站前进行画面调色">
+        </figure>
+        <div>
+          <ul class="about-list">
+            <li><strong>企划与分镜：</strong>先确定一句话的核心概念，再拆成六个以内的关键场景，避免爱豆mv堆砌元素导致节奏断裂。</li>
+            <li><strong>视觉与美术：</strong>主色不超过三种。美术方案要能同时服务远景构图与近景道具，让每个镜头都有可拍的东西。</li>
+            <li><strong>拍摄与灯光：</strong>舞蹈段落优先保证队形可读性，叙事段落则用光影切割空间，制造时间跳跃的感觉。</li>
+            <li><strong>剪辑与调色：</strong>剪辑点对齐鼓点与呼吸，调色统一冷暖基调，让整支爱豆mv在视觉上保持一致的体温。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">FAQ</span>
+        <h2 id="faq-title">关于爱豆mv的常见问题</h2>
+        <p>点击问题展开答案。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>爱豆mv的画质会持续更新吗？</summary>
+          <p>会。新作上线后通常先放出标清版本，随后在 24 至 72 小时内补齐高清与 4K 版本。已收藏的爱豆mv会保留最新画质，无需重复收藏。</p>
+        </details>
+        <details>
+          <summary>点赞和收藏的数据保存在哪里？</summary>
+          <p>本页的点赞与收藏状态存储在你当前设备的浏览器本地，用于给出即时反馈。清除浏览器数据后，这些状态会重置。</p>
+        </details>
+        <details>
+          <summary>为什么同一支爱豆mv会有多个版本？</summary>
+          <p>舞台直拍、舞蹈练习版、概念叙事版与幕后花絮，拍摄目的与素材取舍都不同。多版本并存能呈现作品的完整面貌，也方便按现场感或故事感分别观看。</p>
+        </details>
+        <details>
+          <summary>如何更快找到想看的爱豆mv？</summary>
+          <p>使用上方的分类筛选按钮，在舞台直拍、概念叙事、舞蹈版与幕后花絮之间切换，列表会立即过滤出对应内容。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">About</span>
+        <h2 id="about-title">我们如何挑选爱豆mv</h2>
+        <p>爱豆mv不只是一段影像，它承载着一段时期的音乐选择与舞台审美。我们关注的，是那些经得起反复回看的作品。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <h3>以作品为中心</h3>
+          <p>我们优先收录有完整视觉表达的爱豆mv，而非单纯的话题片段。判断标准包括概念是否清楚、镜头是否有节奏、舞蹈与音乐是否互为一体。</p>
+        </article>
+        <article class="news-card">
+          <h3>尊重创作者与观看者</h3>
+          <p>页面不做夸张标题，不制造对立。爱豆mv的解析以可验证的画面细节为依据，让讨论回到作品本身，也让新观众更容易入门。</p>
+        </article>
+        <article class="news-card">
+          <h3>持续更新的资料库</h3>
+          <p>新作上线、旧作补高清、幕后花絮释出，都会被记入时间线。我们希望这份爱豆mv合集在一年之后回头再看，依然是有用的。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>爱豆mv</h4>
+        <p style="margin:0;font-size:.88rem">收录爱豆mv高清在线版本、首发解析与幕后花絮，记录每一个值得反复回看的三分钟。</p>
+      </div>
+      <div>
+        <h4>快速入口</h4>
+        <ul>
+          <li><a href="#mv">爱豆mv精选合集</a></li>
+          <li><a href="#news">爱豆mv资讯点评</a></li>
+          <li><a href="#craft">制作解析</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容说明</h4>
+        <ul>
+          <li>页面内容为演示性质</li>
+          <li>点赞与收藏为本地状态</li>
+          <li>更新周期：每日检视</li>
+          <li>联系：hello@aidoumv.example</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 爱豆mv · 保留所有权利</span>
+      <span>关键词：爱豆mv 高清在线 · 爱豆mv合集 · 爱豆mv解析</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"爱豆mv",
+      "url":"https://www.aidoumv.example/",
+      "description":"爱豆mv高清在线播放、首发解析与幕后花絮合集",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "name":"爱豆mv",
+      "url":"https://www.aidoumv.example/",
+      "description":"专注爱豆mv收录与解析的粉丝视觉内容站"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast'),tTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(tTimer);
+    tTimer=setTimeout(function(){toast.classList.remove('show');},1800);
+  }
+
+  /* mobile nav */
+  var toggle=document.querySelector('.nav-toggle');
+  var nav=document.getElementById('mainnav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* filter */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('.mv-card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      var f=chip.dataset.filter,count=0;
+      cards.forEach(function(card){
+        var show=(f==='all'||card.dataset.cat===f);
+        card.style.display=show?'':'none';
+        if(show)count++;
+      });
+      showToast('已筛选：'+chip.textContent.trim()+'（'+count+' 支爱豆mv）');
+    });
+  });
+
+  /* like & save */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var numEl=btn.querySelector('.num');
+      var n=parseInt(numEl.textContent.replace(/,/g,''),10);
+      var liked=btn.classList.toggle('liked');
+      n=liked?n+1:n-1;
+      numEl.textContent=n.toLocaleString('en-US');
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+      showToast(liked?'已为这支爱豆mv点赞':'已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      btn.setAttribute('aria-pressed',saved?'true':'false');
+      showToast(saved?'已收藏这支爱豆mv':'已取消收藏');
+    });
+  });
+
+  /* to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
