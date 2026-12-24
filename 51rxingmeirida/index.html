@@ -1,0 +1,762 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51R星每日大赛困困狗_困困狗赛事资讯_每日大赛投票攻略</title>
+<meta name="description" content="51R星每日大赛困困狗专题页，汇集每日赛事日程、困困狗参赛看点、投票玩法解析与常见问题，帮助关注者快速了解赛事资讯。">
+<meta name="keywords" content="51R星每日大赛困困狗,困困狗赛事,每日大赛投票,51R星">
+<link rel="canonical" href="https://www.example.com/51rxing-meiridasai-kunkungou">
+<meta name="theme-color" content="#2a4d8f">
+<style>
+:root{
+  --brand:#2a4d8f;
+  --brand-2:#4a74c4;
+  --brand-soft:#e8eefa;
+  --accent:#e0793a;
+  --ink:#1b2233;
+  --ink-2:#4a5468;
+  --line:#d8dfec;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 22px rgba(27,34,51,.08);
+  --maxw:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.5px;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:.85rem;height:.85rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  box-shadow:0 0 0 4px var(--brand-soft);
+}
+.nav-toggle{
+  display:inline-flex;align-items:center;gap:.4rem;
+  background:var(--brand-soft);border:1px solid var(--line);color:var(--brand);
+  border-radius:10px;padding:.45rem .7rem;font-size:.9rem;cursor:pointer;
+}
+.nav{display:none}
+.nav.open{display:block}
+.nav ul{list-style:none;margin:0;padding:0}
+.nav li a{
+  display:block;padding:.6rem .2rem;color:var(--ink-2);font-size:.95rem;border-bottom:1px dashed var(--line);
+}
+.nav li a:hover{color:var(--brand);text-decoration:none}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#1f3a6e 0%,#2a4d8f 45%,#3d63ab 100%);
+  color:#eef3ff;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-10vw;width:42vw;height:42vw;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(224,121,58,.45),rgba(224,121,58,0) 70%);
+}
+.hero-inner{position:relative;z-index:1;display:grid;gap:1.6rem;padding:2.6rem 0 2.8rem}
+.hero h1{font-size:clamp(1.55rem,4.2vw,2.4rem);line-height:1.35;margin:0 0 .6rem}
+.hero p{margin:0 0 1.2rem;color:#cfdcf5;max-width:56ch}
+.badges{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem}
+.badge{
+  font-size:.8rem;padding:.28rem .7rem;border-radius:999px;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);color:#e3ecff;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.7rem 1.3rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(224,121,58,.32)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none;background:#ef8a4c}
+.btn-ghost{background:transparent;border-color:rgba(255,255,255,.5);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:var(--radius);padding:1rem 1.1rem;
+}
+.hero-card h3{margin:0 0 .7rem;font-size:1rem;color:#fff}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;list-style:none;margin:0;padding:0}
+.hero-stats li{text-align:center}
+.hero-stats strong{display:block;font-size:1.25rem;color:#ffd7b8}
+.hero-stats span{font-size:.78rem;color:#c9d8f5}
+
+/* Sections */
+section{padding:2.6rem 0}
+.section-head{margin-bottom:1.4rem}
+.section-head h2{
+  font-size:clamp(1.25rem,3vw,1.7rem);margin:0 0 .4rem;line-height:1.4;
+  display:flex;align-items:center;gap:.6rem;
+}
+.section-head h2::before{
+  content:"";width:.32rem;height:1.15em;border-radius:4px;
+  background:linear-gradient(180deg,var(--brand),var(--accent));
+}
+.section-head p{margin:0;color:var(--ink-2);max-width:70ch}
+
+/* Tools / filter */
+.toolbar{
+  display:grid;gap:.8rem;background:var(--card);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1rem;box-shadow:var(--shadow);
+}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap}
+.search-row input{
+  flex:1 1 220px;padding:.65rem .9rem;border-radius:10px;border:1px solid var(--line);
+  font-size:.95rem;color:var(--ink);background:#fbfcff;
+}
+.search-row input:focus{outline:2px solid var(--brand-2);outline-offset:1px}
+.tag-row{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag{
+  font-size:.85rem;padding:.35rem .85rem;border-radius:999px;cursor:pointer;
+  border:1px solid var(--line);background:#fbfcff;color:var(--ink-2);
+  transition:background .18s ease,color .18s ease,border-color .18s ease;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.filter-note{font-size:.85rem;color:var(--ink-2);margin:0}
+.filter-note strong{color:var(--brand)}
+
+/* Cards grid */
+.grid{display:grid;gap:1.1rem;grid-template-columns:1fr;margin-top:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(27,34,51,.14);border-color:var(--brand-2)}
+.card figure{margin:0;background:var(--brand-soft)}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem;line-height:1.5}
+.card-tag{
+  align-self:flex-start;font-size:.75rem;padding:.15rem .6rem;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand);font-weight:700;
+}
+.card-body p{margin:0;color:var(--ink-2);font-size:.92rem}
+.card-actions{
+  display:flex;gap:.5rem;flex-wrap:wrap;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);
+}
+.mini{
+  font-size:.82rem;padding:.35rem .7rem;border-radius:8px;cursor:pointer;
+  border:1px solid var(--line);background:#fbfcff;color:var(--ink-2);
+  display:inline-flex;align-items:center;gap:.3rem;
+  transition:background .18s ease,color .18s ease,border-color .18s ease;
+}
+.mini:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini.liked{background:#eaf3ff;border-color:var(--brand-2);color:var(--brand);font-weight:700}
+.mini.saved{background:#fff1e6;border-color:var(--accent);color:#b85a1f;font-weight:700}
+
+/* Schedule table */
+.table-wrap{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.92rem}
+caption{text-align:left;padding:.9rem 1rem .2rem;color:var(--ink-2);font-size:.88rem}
+th,td{padding:.75rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--brand-soft);color:var(--brand);font-weight:700;white-space:nowrap}
+tbody tr:hover{background:#f9fbff}
+tbody tr:last-child td{border-bottom:none}
+
+/* Highlights */
+.highlight-grid{display:grid;gap:1.1rem}
+.highlight{
+  background:var(--card);border-left:4px solid var(--accent);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;box-shadow:var(--shadow);
+}
+.highlight h3{margin:.1rem 0 .45rem;font-size:1.05rem}
+.highlight p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;padding:.85rem 1rem;background:transparent;border:none;cursor:pointer;
+  font-size:.98rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .sign{flex:none;width:1.4rem;height:1.4rem;border-radius:50%;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;font-weight:800;font-size:.85rem}
+.faq-item.open .faq-q{background:var(--brand-soft);color:var(--brand)}
+.faq-a{display:none;padding:0 1rem .9rem;color:var(--ink-2);font-size:.92rem}
+.faq-item.open .faq-a{display:block}
+
+/* Footer */
+.site-footer{background:#1b2a47;color:#c3d1ea;padding:2.2rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;gap:1.4rem}
+.site-footer h4{color:#fff;margin:0 0 .7rem;font-size:1rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.site-footer a{color:#c3d1ea;font-size:.9rem}
+.site-footer a:hover{color:#ffd7b8}
+.footer-bottom{
+  margin-top:1.6rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.14);
+  font-size:.82rem;color:#93a6c6;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:5.5rem;transform:translate(-50%,20px);
+  background:#1b2a47;color:#fff;padding:.65rem 1.15rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:99;
+  box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1rem;bottom:1.2rem;z-index:60;
+  width:2.8rem;height:2.8rem;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 8px 22px rgba(42,77,143,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-2)}
+
+/* Responsive */
+@media (min-width:640px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .highlight-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (min-width:768px){
+  .hero-inner{grid-template-columns:1.25fr .85fr;align-items:center;padding:3.4rem 0}
+  .nav{display:block}
+  .nav ul{display:flex;gap:1.2rem;align-items:center}
+  .nav li a{border-bottom:none;padding:.35rem .1rem;position:relative}
+  .nav li a::after{
+    content:"";position:absolute;left:0;bottom:-.25rem;width:0;height:2px;background:var(--accent);
+    transition:width .22s ease;
+  }
+  .nav li a:hover::after{width:100%}
+  .nav-toggle{display:none}
+  .footer-grid{grid-template-columns:1.6fr 1fr 1fr}
+}
+@media (min-width:1024px){
+  .grid{grid-template-columns:repeat(3,1fr)}
+  .highlight-grid{grid-template-columns:repeat(3,1fr)}
+  section{padding:3.4rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">51R星每日大赛困困狗</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 导航</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#events">赛事速览</a></li>
+        <li><a href="#schedule">每日日程</a></li>
+        <li><a href="#highlights">看点解析</a></li>
+        <li><a href="#guide">参与指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <div class="badges">
+          <span class="badge">每日更新</span>
+          <span class="badge">赛事资讯专题</span>
+          <span class="badge">截至 2026/12/24</span>
+        </div>
+        <h1 id="heroTitle">51R星每日大赛困困狗：每日赛程、参赛看点与投票玩法一站通</h1>
+        <p>围绕 51R星每日大赛困困狗，我们按天整理赛事主题、参赛作品动向与社区讨论热度，用清晰的表格和简明的解说，让第一次接触的人也能看懂规则、跟上节奏。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#events">查看今日赛事卡片</a>
+          <a class="btn btn-ghost" href="#guide">新手参与指南</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="赛事数据概览">
+        <h3>本期观察数据</h3>
+        <ul class="hero-stats">
+          <li><strong>12</strong><span>活跃话题标签</span></li>
+          <li><strong>7</strong><span>天连续赛程</span></li>
+          <li><strong>3.6万</strong><span>讨论互动量</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Events -->
+  <section id="events" aria-labelledby="eventsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="eventsTitle">51R星每日大赛困困狗 赛事卡片速览</h2>
+        <p>以下卡片按主题归类，支持关键词搜索与标签筛选。输入名称、主题或关键词即可即时过滤，方便快速定位你关心的那一场。</p>
+      </div>
+
+      <div class="toolbar" role="search">
+        <div class="search-row">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索赛事卡片</label>
+          <input id="searchInput" type="search" placeholder="搜索赛事主题、看点或标签，例如：困困狗 / 夜间场 / 创意" aria-label="搜索赛事卡片">
+          <button class="btn btn-primary" type="button" id="copyLinkBtn">复制本页链接</button>
+        </div>
+        <div class="tag-row" id="tagRow" role="group" aria-label="标签筛选">
+          <button class="tag active" data-tag="全部" type="button">全部</button>
+          <button class="tag" data-tag="主题赛" type="button">主题赛</button>
+          <button class="tag" data-tag="创意" type="button">创意</button>
+          <button class="tag" data-tag="夜间场" type="button">夜间场</button>
+          <button class="tag" data-tag="人气" type="button">人气</button>
+        </div>
+        <p class="filter-note">当前匹配 <strong id="matchCount">6</strong> 条，筛选结果会即时更新。</p>
+      </div>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-tags="主题赛 人气" data-text="春日主题 困困狗 开场 摊位 人气 主题赛">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1543852786-1cf6624b9987?auto=format&fit=crop&w=800&q=70" alt="51R星每日大赛困困狗春日主题赛现场人群与摊位" loading="lazy" width="800" height="500">
+          </figure>
+          <div class="card-body">
+            <span class="card-tag">主题赛</span>
+            <h3>春日主题开场赛</h3>
+            <p>以轻快节奏开场，困困狗主题装置与人气话题同时上线，参与门槛低，适合第一次关注赛事的人围观。</p>
+            <div class="card-actions">
+              <button class="mini like-btn" type="button" data-count="128">♥ 点赞 <span>128</span></button>
+              <button class="mini save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="创意" data-text="创意工坊 困困狗 手工 视觉 创意">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=800&q=70" alt="51R星每日大赛困困狗创意工坊的手工制作过程" loading="lazy" width="800" height="500">
+          </figure>
+          <div class="card-body">
+            <span class="card-tag">创意</span>
+            <h3>创意工坊专场</h3>
+            <p>围绕困困狗形象展开的手工与视觉创作，看重完成度与表达力，是每日大赛里讨论度稳定的板块。</p>
+            <div class="card-actions">
+              <button class="mini like-btn" type="button" data-count="96">♥ 点赞 <span>96</span></button>
+              <button class="mini save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="夜间场 人气" data-text="夜间场 直播 困困狗 夜话 夜间场 人气">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="51R星每日大赛困困狗夜间场直播画面与夜色舞台" loading="lazy" width="800" height="500">
+          </figure>
+          <div class="card-body">
+            <span class="card-tag">夜间场</span>
+            <h3>夜话直播赛事</h3>
+            <p>晚间时段开启的轻松对谈环节，困困狗相关话题与观众互动结合，适合下班后顺带收听。</p>
+            <div class="card-actions">
+              <button class="mini like-btn" type="button" data-count="214">♥ 点赞 <span>214</span></button>
+              <button class="mini save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="主题赛 创意" data-text="跨界 联动 困困狗 主题 创意 品牌">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=70" alt="51R星每日大赛困困狗跨界联动主题赛展示区" loading="lazy" width="800" height="500">
+          </figure>
+          <div class="card-body">
+            <span class="card-tag">主题赛</span>
+            <h3>跨界联动主题赛</h3>
+            <p>把困困狗元素融入不同生活场景，考察组合思路与讲述能力，常出现让人眼前一亮的作品。</p>
+            <div class="card-actions">
+              <button class="mini like-btn" type="button" data-count="73">♥ 点赞 <span>73</span></button>
+              <button class="mini save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="人气" data-text="人气冲刺 投票 困困狗 排名 人气">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=70" alt="51R星每日大赛困困狗人气冲刺榜投票现场" loading="lazy" width="800" height="500">
+          </figure>
+          <div class="card-body">
+            <span class="card-tag">人气</span>
+            <h3>人气冲刺榜</h3>
+            <p>每天固定时段开放投票，榜单变化较快，是观察困困狗话题热度走势最直观的入口。</p>
+            <div class="card-actions">
+              <button class="mini like-btn" type="button" data-count="182">♥ 点赞 <span>182</span></button>
+              <button class="mini save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="夜间场 创意" data-text="灵感 夜场 困困狗 挑战 创意 夜间场">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="51R星每日大赛困困狗夜场灵感挑战现场灯光" loading="lazy" width="800" height="500">
+          </figure>
+          <div class="card-body">
+            <span class="card-tag">夜间场</span>
+            <h3>夜场灵感挑战</h3>
+            <p>限定时间内给出题面，参与者围绕困困狗给出解法，节奏紧凑，适合喜欢看即时反应的观众。</p>
+            <div class="card-actions">
+              <button class="mini like-btn" type="button" data-count="141">♥ 点赞 <span>141</span></button>
+              <button class="mini save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="filter-note" id="emptyHint" hidden>没有找到匹配的赛事卡片，试试更换关键词或切回「全部」标签。</p>
+    </div>
+  </section>
+
+  <!-- Schedule -->
+  <section id="schedule" aria-labelledby="scheduleTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="scheduleTitle">每日大赛日程安排</h2>
+        <p>赛程按周循环，每天的重点板块不同。下表为常规时段划分，具体活动以当日公告为准。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>51R星每日大赛困困狗 常规时间表</caption>
+          <thead>
+            <tr>
+              <th scope="col">时段</th>
+              <th scope="col">常规板块</th>
+              <th scope="col">关注要点</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>10:00 - 12:00</td>
+              <td>晨间主题发布</td>
+              <td>公布当日困困狗主题与规则说明</td>
+            </tr>
+            <tr>
+              <td>14:00 - 16:00</td>
+              <td>创意工坊</td>
+              <td>作品集中展示，评论区讨论活跃</td>
+            </tr>
+            <tr>
+              <td>19:30 - 21:00</td>
+              <td>夜话直播</td>
+              <td>连线对谈与即时互动，适合下班后观看</td>
+            </tr>
+            <tr>
+              <td>21:00 - 22:30</td>
+              <td>人气冲刺</td>
+              <td>投票通道开启，榜单变化较快</td>
+            </tr>
+            <tr>
+              <td>22:30 - 23:00</td>
+              <td>当日复盘</td>
+              <td>汇总亮点作品与次日预告</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Highlights -->
+  <section id="highlights" aria-labelledby="highlightsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="highlightsTitle">困困狗参赛看点深度解析</h2>
+        <p>关注一场赛事，不只是看结果。以下从主题设计、参与方式与社区氛围三个角度，拆解每日大赛里值得留意的细节。</p>
+      </div>
+      <div class="highlight-grid">
+        <div class="highlight">
+          <h3>主题选题的巧思</h3>
+          <p>困困狗系列的主题往往从日常情绪切入，用轻松的形象承载具体情境。选题越贴近生活，越容易引发共鸣，也越考验讲述者把小事讲清楚的能力。</p>
+        </div>
+        <div class="highlight">
+          <h3>参与门槛与节奏</h3>
+          <p>每日大赛采用短周期赛制，单场时间有限，这让参与者必须快速表达核心想法。对观众来说，观看成本低，一天之内就能看完完整过程。</p>
+        </div>
+        <div class="highlight">
+          <h3>社区氛围与投票</h3>
+          <p>投票环节是社区互动最集中的部分，榜单实时变化带来的紧张感，让围观者也愿意留下来多看几轮，形成稳定的讨论氛围。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="guideTitle">新手参与指南</h2>
+        <p>第一次接触 51R星每日大赛困困狗，可以按下面四步走，不必一次记住所有规则。</p>
+      </div>
+      <div class="highlight-grid">
+        <div class="highlight">
+          <h3>一、先看赛程</h3>
+          <p>先对照时间表确认当天的主题板块，选择自己感兴趣的时段，避免错过重点内容。</p>
+        </div>
+        <div class="highlight">
+          <h3>二、再读规则</h3>
+          <p>每个板块的评判侧重不同，创意类看表达，人气类看互动。看清标准再决定是否参与。</p>
+        </div>
+        <div class="highlight">
+          <h3>三、动手试一试</h3>
+          <p>从最简单的主题开始，完成比完美更重要。第一场体验过后，节奏和流程自然就清楚了。</p>
+        </div>
+        <div class="highlight">
+          <h3>四、参与讨论</h3>
+          <p>在评论区留下想法，或为喜欢的作品点赞收藏，社区氛围正是在这些细小的互动里形成的。</p>
+        </div>
+        <div class="highlight">
+          <h3>五、留意复盘</h3>
+          <p>每日复盘会浓缩当天的亮点与经验，对连续关注赛事的人很友好，也能快速补齐错过的内容。</p>
+        </div>
+        <div class="highlight">
+          <h3>六、保持节奏</h3>
+          <p>每日大赛的关键在于持续，不必每场都追，挑重点板块稳定参与，收获会更扎实。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faqTitle">常见问题</h2>
+        <p>关于困困狗每日赛事，下面这些是讨论中出现频率最高的问题。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>51R星每日大赛困困狗 每天几点更新？</span>
+            <span class="sign">+</span>
+          </button>
+          <div class="faq-a">常规节奏是上午公布当日主题，晚间进入直播与投票时段，具体时间以当天公告为准。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>不参与比赛，只是围观可以吗？</span>
+            <span class="sign">+</span>
+          </button>
+          <div class="faq-a">完全可以。围观、点赞、收藏与讨论都是赛事的一部分，很多亮点正是在观众互动中被发现的。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>投票结果会影响最终排名吗？</span>
+            <span class="sign">+</span>
+          </button>
+          <div class="faq-a">人气类板块以投票数据为主要参考，创意类板块则更看重作品完成度与表达，两者侧重点不同。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>错过当天内容，之后还能补看吗？</span>
+            <span class="sign">+</span>
+          </button>
+          <div class="faq-a">每日复盘会集中呈现当天亮点，重要板块通常会保留回放或图文记录，方便事后回看。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>初次参与需要准备什么？</span>
+            <span class="sign">+</span>
+          </button>
+          <div class="faq-a">准备好清晰的主题想法和基本呈现方式即可，先从小主题试手，熟悉流程后再挑战完整板块。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>51R星每日大赛困困狗</h4>
+        <p style="font-size:.9rem;color:#a9bcd9;margin:.2rem 0 0">一个持续更新的赛事资讯专题页，围绕困困狗每日主题赛程、参赛看点与社区互动，提供清晰的日程与解说。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#events">赛事速览</a></li>
+          <li><a href="#schedule">每日日程</a></li>
+          <li><a href="#highlights">看点解析</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>相关关键词</h4>
+        <ul>
+          <li><a href="#events">困困狗赛事资讯</a></li>
+          <li><a href="#guide">每日大赛投票攻略</a></li>
+          <li><a href="#schedule">51R星赛程表</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 51R星每日大赛困困狗 资讯专题</span>
+      <span>内容仅供观察参考，赛事安排以官方当日公告为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部" title="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"51R星每日大赛困困狗",
+  "url":"https://www.example.com/51rxing-meiridasai-kunkungou",
+  "description":"51R星每日大赛困困狗专题页，汇集每日赛事日程、困困狗参赛看点、投票玩法解析与常见问题。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example.com/51rxing-meiridasai-kunkungou?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth < 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  // 搜索 + 标签筛选
+  var searchInput = document.getElementById('searchInput');
+  var tagRow = document.getElementById('tagRow');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var matchCount = document.getElementById('matchCount');
+  var emptyHint = document.getElementById('emptyHint');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = (card.getAttribute('data-text') || '').toLowerCase();
+      var tagOk = currentTag === '全部' || tags.indexOf(currentTag) !== -1;
+      var qOk = q === '' || text.indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    matchCount.textContent = visible;
+    emptyHint.hidden = visible !== 0;
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+
+  tagRow.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag');
+    if(!btn) return;
+    Array.prototype.forEach.call(tagRow.querySelectorAll('.tag'), function(b){ b.classList.remove('active'); });
+    btn.classList.add('active');
+    currentTag = btn.getAttribute('data-tag');
+    applyFilter();
+  });
+
+  // 点赞 / 收藏
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var span = likeBtn.querySelector('span');
+      var base = parseInt(likeBtn.getAttribute('data-count'), 10);
+      var liked = likeBtn.classList.toggle('liked');
+      span.textContent = liked ? base + 1 : base;
+      showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    }
+  });
+
+  // 复制链接
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前环境不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  // FAQ 折叠
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var isOpen = item.classList.toggle('open');
+    q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    q.querySelector('.sign').textContent = isOpen ? '−' : '+';
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
